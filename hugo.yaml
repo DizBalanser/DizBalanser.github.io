@@ -82,14 +82,14 @@ languages:
           title: ""
           weight: 5
         - identifier: cv-ai
-          name: AI Engineer
+          name: AI & Software Engineering
           parent: resume
           url: /files/cv_ai_engineer.pdf
           weight: 1
           params:
             newPage: true
         - identifier: cv-quant
-          name: Quant Researcher
+          name: Financial Data Engineering
           parent: resume
           url: /files/cv_quant.pdf
           weight: 2
@@ -98,7 +98,7 @@ languages:
 
 params:
   title: "Sanatbek Zhamurzaev"
-  description: "AI Engineer, Data Scientist & Quantitative Researcher | Python, LLMs, Algorithmic Trading"
+  description: "Software engineering portfolio of Sanatbek Zhamurzaev in Budapest. Python, Java, SQL, financial data, automation and AI projects at ELTE."
   favicon: "/fav.png"
   useBootstrapCDN: false
   mathjax: false
@@ -129,17 +129,17 @@ params:
 
   hero:
     enable: true
-    intro: "Hi, my name is"
-    title: "Sanatbek."
-    subtitle: "AI Engineer · Data Scientist · Quant Researcher"
-    content: "Building intelligent systems at the intersection of AI and data. From deploying enterprise LLM workflows and extracting insights from complex datasets to analyzing crypto markets since 2021 — I ship things that matter."
+    intro: "Budapest, Hungary · Computer Science at ELTE"
+    title: "Sanatbek Zhamurzaev"
+    subtitle: "Software & Data Engineering"
+    content: "I build Python pipelines for market data and business reporting. My projects include a transaction anomaly detector, a market scanner and ClearMind, my AI assistant for personal planning."
     image: /images/hero.jpg
     bottomImage:
       enable: true
     roundImage: true
     button:
       enable: true
-      name: "Resume"
+      name: "Download CV"
       url: "/files/resume.pdf"
       download: true
       newPage: false
@@ -157,27 +157,25 @@ params:
     title: "About Me"
     image: "/images/me.jpg"
     content: |-
-      I'm a Computer Science student at ELTE University (Budapest, Stipendium Hungaricum Scholar, Top 5%) working at the intersection of **AI Engineering** and **Quantitative Research**.
+      I study Computer Science at **Eötvös Loránd University** in Budapest on a Stipendium Hungaricum scholarship. As a teaching assistant, I helped students debug algorithms and reason about time and space complexity.
 
-      **As an AI Engineer**, I build intelligent automation workflows, RAG systems, and LLM-powered tools for real businesses. Currently at [ModifAI Labs](https://modifai.com), deploying AI-driven solutions that cut manual work by 40%.
+      I started following financial markets in 2021. A question I kept coming back to was whether a sudden price move was accompanied by a change in open interest. I built a **Python scanner** that compares those signals in five-minute windows.
 
-      **As a Quantitative Researcher**, I've been actively analyzing and trading Crypto & TradFi markets since 2021 — building automated scanners, statistical signal generators, and event-driven trading models.
-
-      I also lead tech operations at **Google Developer Groups ELTE**, organizing hackathons and DevFest events for 200+ participants.
+      At **ToiWare**, I automated reporting with Python and webhooks. For my [ClearMind thesis](https://github.com/DizBalanser/ClearMind), I’m exploring how an assistant can retrieve context from personal notes and turn it into practical plans.
     skills:
       enable: true
-      title: "Technologies I work with:"
+      title: "Tools I use"
       items:
         - "Python"
         - "Java"
         - "SQL"
-        - "C"
+        - "Pandas"
         - "JavaScript"
         - "Bash"
         - "FastAPI"
         - "Docker"
-        - "AWS"
-        - "Azure"
+        - "pytest"
+        - "TypeScript"
         - "Git"
         - "Linux"
         - "LLM APIs"
@@ -186,73 +184,48 @@ params:
   experience:
     enable: true
     items:
-      - company: "ModifAI Labs"
-        companyUrl: "#"
-        jobs:
-          - name: "AI Automation Engineer"
-            date: "Jun 2026 - Present"
-            content: |-
-              - Engineered and deployed 5+ automated AI-driven workflows using n8n and custom Python scripts, streamlining the entire enterprise sales pipeline from lead capture to qualification
-              - Integrated OpenAI and Gemini LLM APIs to process and classify unstructured business data (emails, LinkedIn profiles, company descriptions), reducing manual lead qualification time by over 40%
-              - Built webhook-based event triggers connecting CRM systems, email platforms, and internal dashboards for real-time sales team notifications
-
       - company: "EPAM Lab"
-        companyUrl: "https://epam.com"
+        companyUrl: "https://www.epam.com/"
         jobs:
           - name: "Python Intern"
-            date: "May 2026 - Present"
-            content: |-
-              - Completed a rigorous 12-week enterprise software engineering program focused on scalable Python development, microservices architecture, and production-grade code quality
-              - Implemented RESTful API services following clean architecture principles with comprehensive unit and integration testing, achieving 90%+ test coverage
-              - Collaborated in Agile sprints with cross-functional teams, participating in code reviews and pair programming sessions
-
-      - company: "Google Developer Groups ELTE"
-        companyUrl: "https://gdg.community.dev"
-        jobs:
-          - name: "Technical Lead"
-            date: "Aug 2025 - Present"
-            content: |-
-              - Supported technical operations for DevFest Budapest — a flagship Google developer event with 150+ attendees, handling speaker coordination and live demos
-              - Organized a GSoC informational session featuring the Head of Google Summer of Code, promoting open-source contributions among ELTE students
-              - Designed technical challenges and built automated judging pipelines for hackathons with 200+ participants, reducing manual scoring time by 60%
-
-      - company: "ELTE University"
-        companyUrl: "https://www.elte.hu"
-        jobs:
-          - name: "Teaching Assistant — Algorithms & Data Structures"
-            date: "Jan 2026 - Jun 2026"
-            content: |-
-              - Mentored a cohort of 300+ international students, evaluating complex Java implementations for algorithmic efficiency, tree traversals, graph algorithms, and sorting
-              - Graded 500+ assignments per semester with detailed actionable feedback on code quality, time complexity analysis, and edge-case handling, improving average student optimization scores by 25%
-
-      - company: "Dr. Alexander Chervov"
-        companyUrl: "#"
-        jobs:
-          - name: "Research Assistant — Data Analysis"
-            date: "May 2025 - Oct 2025"
-            content: |-
-              - Conducted comprehensive Exploratory Data Analysis (EDA) using Python, Pandas, and Jupyter Notebooks on 10+ GB of structural biology datasets
-              - Co-authored and formatted 50+ pages of technical research documentation and analytical findings utilizing LaTeX for academic publication
-              - Developed reproducible data pipelines for cleaning, transforming, and visualizing complex multi-dimensional research data
+            date: "May 2026 – Present"
+            content: "I’m developing Python applications as part of a structured software engineering training program."
 
       - company: "ToiWare"
-        companyUrl: "#"
         jobs:
           - name: "Automation & Backend Developer"
-            date: "Nov 2025 - Jun 2026"
+            date: "Nov 2025 – Jun 2026"
             content: |-
-              - Architected scalable API pipelines integrating Webhooks, Make.com, and Airtable, automating the entire data flow from client intake to internal dashboards and saving the team 15+ hours of manual data entry per week
-              - Developed robust Python ETL scripts featuring multi-key deduplication, data validation, and anomaly detection, reducing data formatting errors by 35%
-              - Took full ownership of backend reliability, monitoring pipeline health and implementing error recovery mechanisms
+              - Wrote Python scripts to collect data, identify duplicate records across multiple fields and prepare Excel reports.
+              - Connected Airtable and the WhatsApp API using Make.com webhooks to automate recurring reports.
+
+      - company: "ELTE"
+        companyUrl: "https://www.elte.hu/en/"
+        jobs:
+          - name: "Teaching Assistant — Algorithms & Data Structures"
+            date: "Jan 2026 – Jun 2026"
+            content: "I helped students trace Java programs, debug assignments and compare algorithms during weekly practical sessions."
+
+      - company: "Dr. Alexander Chervov"
+        jobs:
+          - name: "Research Assistant — Data Analysis"
+            date: "May 2025 – Oct 2025"
+            content: |-
+              - Cleaned and analyzed over 10 GB of research data in Python, investigated anomalies and prepared charts and Excel summaries.
+              - Co-authored over 50 pages of analytical reports.
 
       - company: "Manevision"
-        companyUrl: "#"
         jobs:
           - name: "Visual Data Engineer"
-            date: "Jun 2025 - Dec 2025"
-            content: |-
-              - Automated extensive data cleaning and preprocessing pipelines using Python, successfully structuring 5,000+ visual data samples for downstream ML model training
-              - Optimized Python scripts to handle large metadata files (JSON, CSV), decreasing data processing execution time by 25% and ensuring 99% dataset consistency across batches
+            date: "Jun 2025 – Dec 2025"
+            content: "I used Python to prepare visual datasets for machine learning and process their JSON and CSV metadata."
+
+      - company: "GDG ELTE"
+        companyUrl: "https://gdg.community.dev/"
+        jobs:
+          - name: "Technical Lead"
+            date: "Aug 2025 – Present"
+            content: "I helped organize DevFest Budapest, a Google Summer of Code information session and technical challenges for student hackathons."
 
   education:
     enable: true
@@ -262,7 +235,7 @@ params:
           name: "Eötvös Loránd University (ELTE)"
           url: "https://www.elte.hu"
         date: "Sep 2023 - Present"
-        GPA: "Stipendium Hungaricum Scholar, Top 5%"
+        GPA: "Stipendium Hungaricum Scholar"
         content: |-
           **Thesis:** ClearMind — Personal Digital Twin Assistant (Python, RAG, FastAPI, React)
 
@@ -281,40 +254,46 @@ params:
         content: "Engineered an AI solution with Azure OpenAI, implementing dynamic programming for API payload optimization within strict token limits."
         url: "https://github.com/DizBalanser/gde_mit_hackathon"
       - title: "LauzHack — UBS Challenge"
-        content: "Built transaction anomaly detection on 10,000+ rows of financial data under a 24-hour deadline. Analyzed customer profiles and flagged suspicious patterns."
+        content: "Developed a financial transaction screening tool during a 24-hour hackathon."
       - title: "GDG ELTE — DevFest & GSoC"
-        content: "Technical Lead organizing flagship developer events for 150+ attendees and hackathon judging systems for 200+ participants."
+        content: "Helped run developer events and introduced students to open-source opportunities through Google Summer of Code."
       - title: "Stipendium Hungaricum Scholar"
-        content: "Awarded Hungarian government scholarship for academic excellence. Top 5% of international applicants."
-      - title: "Crypto Trading Since 2021"
-        content: "4+ years of active market analysis. Built automated Python scanners for momentum detection, OI analysis, and event-driven signals."
+        content: "Awarded a scholarship to study Computer Science at ELTE in Budapest."
+      - title: "ClearMind — Backend tests"
+        content: "The thesis prototype reached 86.82% backend code coverage in its milestone evaluation."
+        url: "https://github.com/DizBalanser/ClearMind/blob/main/results/evaluation_summary.md"
 
   projects:
     enable: true
     items:
-      - title: "ClearMind — Personal Digital Twin"
-        content: "Bachelor's thesis: Scalable digital twin with Gemini API handling 100+ daily NL queries. RAG backend with FastAPI reducing retrieval latency by 30%. React frontend with real-time chat."
+      - title: "Transaction Anomaly Detection"
+        content: "For the UBS challenge at LauzHack, I built a Python tool that screens financial transactions and flags unusual records for review."
+        image: /images/projects/anomalies.svg
+        badges: ["Python", "Financial data", "LauzHack"]
+        featured:
+          name: "Finance CV"
+          link: /files/cv_quant.pdf
+
+      - title: "Market Data Scanner"
+        content: "My scanner flags sharp price moves in five-minute windows and compares them with changes in volume and open interest."
+        image: /images/projects/trading.png
+        badges: ["Python", "Pandas", "Time series"]
+
+      - title: "Custom Market Indices"
+        content: "I tracked stock baskets and cryptocurrency indices in Python and Excel, comparing their returns with the S&P 500 and the Invesco QQQ ETF."
+        image: /images/projects/indices.svg
+        badges: ["Python", "Excel", "Benchmarking"]
+
+      - title: "ClearMind — BSc Thesis"
+        content: "A personal assistant that retrieves context from notes. FastAPI connects a React interface to Gemini and a SQLite store for profile memory."
         image: /images/projects/clearmind.png
-        badges:
-          - "Python"
-          - "FastAPI"
-          - "React"
-          - "RAG"
-          - "Gemini API"
-          - "TypeScript"
+        badges: ["Python", "FastAPI", "React", "SQL"]
         links:
           - icon: fab fa-github
             url: https://github.com/DizBalanser/ClearMind
-
-      - title: "Algorithmic Trading Signals"
-        content: "Automated Python scanners for Crypto & TradFi: 5-minute anomaly detection correlated with Open Interest spikes, Japanese candlestick pattern recognition, event-driven news impact signals. Active since 2021."
-        image: /images/projects/trading.png
-        badges:
-          - "Python"
-          - "Pandas"
-          - "Statistical Analysis"
-          - "Market Microstructure"
-          - "REST APIs"
+        featured:
+          name: "Test results"
+          link: https://github.com/DizBalanser/ClearMind/blob/main/results/evaluation_summary.md
 
       - title: "GDE MIT Hackathon — AI Cloud Solution"
         content: "Collaborative AI solution using Azure OpenAI with dynamic programming for large context window management and efficient API payload optimization."
@@ -367,7 +346,7 @@ params:
     enable: true
     title: "Get In Touch"
     content: |
-      My inbox is always open. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+      I’m based in Budapest and open to software engineering, financial data and AI roles. Send me a message about your team or project.
 
       **work.sanatbek@gmail.com**
     email: "work.sanatbek@gmail.com"
